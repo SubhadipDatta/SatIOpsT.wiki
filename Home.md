@@ -1,5 +1,5 @@
 # SatIOpsT: Satellite Image Operations Toolbox
-This package helps you to run various operations on satellite images. Currently Under development.
+This package helps you to run various oparations on satellite images. Currently Under development.
 
 ### Installation Process:
 You need anaconda or miniconda to run this package. First install anaconda or miniconda in your PC, From anaconda navigator or anaconda terminal run:
@@ -9,8 +9,6 @@ You need anaconda or miniconda to run this package. First install anaconda or mi
     pip install SatIOpsT
 
 ### Change log:
-#### -0.0.1
-        -Build first version of the package.
 #### -0.0.2
         -fixed some minor bugs
         -updated documentation.
@@ -19,3 +17,6 @@ You need anaconda or miniconda to run this package. First install anaconda or mi
         -added Filtering techniques.
 #### -0.0.3
         -managed some errors.
+#### -0.0.4
+        -Fixed some bugs.
+		-Added Reprojection.
