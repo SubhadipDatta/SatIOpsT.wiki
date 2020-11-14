@@ -1,4 +1,4 @@
-# SatIOpsT: Satellite Image Oparations Toolbox
+# SatIOpsT: Satellite Image Operations Toolbox
 This package helps you to run various operations on satellite images. Currently Under development.
 
 ### Installation Process:
@@ -17,3 +17,5 @@ You need anaconda or miniconda to run this package. First install anaconda or mi
         -added new minor features.
         -added NDI (Normalized Difference Index)
         -added Filtering techniques.
+#### -0.0.3
+        -managed some errors.
