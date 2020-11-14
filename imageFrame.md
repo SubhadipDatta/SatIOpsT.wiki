@@ -1,5 +1,5 @@
 # Conversion between numpy array and pandas dataframe of satellite image.
-### satiopst.imageFrame.***imagetoframe***(imgarray)
+## satiopst.imageFrame.***imagetoframe***(imgarray)
 
 Convert n-d image array to stucture data for ML algo.
 
@@ -16,7 +16,7 @@ Returns
 ***
 
 
-### satiopst.imageFrame.***frametoimage***(imgframe,imgmeta)
+## satiopst.imageFrame.***frametoimage***(imgframe,imgmeta)
 
 To convert stuctured image frame to nd image array.
 
