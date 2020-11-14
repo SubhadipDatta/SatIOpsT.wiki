@@ -1,6 +1,6 @@
 # Read and Write a Satellite Image in Python Env:
 
-### satiopst.imgReadWrite.***imgRead***(imgpath,mode="r")
+## satiopst.imgReadWrite.***imgRead***(imgpath,mode="r")
 
 Import satellite image to python env.
 
@@ -16,7 +16,7 @@ Returns
 >imgmeta : Metadata of the image.
 
 
-### satiopst.imgReadWrite.***imgWrite***(imgarray,filepath,imgmeta,mode="w",bands=1)
+## satiopst.imgReadWrite.***imgWrite***(imgarray,filepath,imgmeta,mode="w",bands=1)
 
 Export or write satellite image from python enviroment to disk.
 
