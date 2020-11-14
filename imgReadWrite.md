@@ -16,6 +16,9 @@ Returns
 >imgmeta : Metadata of the image.
 
 
+***
+
+
 ## satiopst.imgReadWrite.***imgWrite***(imgarray,filepath,imgmeta,mode="w",bands=1)
 
 Export or write satellite image from python enviroment to disk.
