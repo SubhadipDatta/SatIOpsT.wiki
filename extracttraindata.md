@@ -1,4 +1,4 @@
-### satiopst.extracttraindata.***extractbypolygon***(imgpath,shppath,mode="r",class_col=None)
+## satiopst.extracttraindata.***extractbypolygon***(imgpath,shppath,mode="r",class_col=None)
 
 Extract values from satellite image acoording to the given shapefile containing class information for classification.
 
