@@ -15,4 +15,4 @@ You need anaconda or miniconda to run this package. First install anaconda or mi
         -Fixed some bugs.
 	-Added Reprojection.
 #### -0.0.6
-        -Added time series convertions for Raster data.
+        -Added time series conversions for Raster data.
