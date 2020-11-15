@@ -9,14 +9,10 @@ You need anaconda or miniconda to run this package. First install anaconda or mi
     pip install SatIOpsT
 
 ### Change log:
-#### -0.0.2
-        -fixed some minor bugs
-        -updated documentation.
-        -added new minor features.
-        -added NDI (Normalized Difference Index)
-        -added Filtering techniques.
 #### -0.0.3
         -managed some errors.
 #### -0.0.4
         -Fixed some bugs.
-		-Added Reprojection.
+	-Added Reprojection.
+#### -0.0.6
+        -Added time series convertions for Raster data.
